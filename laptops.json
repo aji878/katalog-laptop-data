@@ -14,7 +14,12 @@
       "stock": 3,
       "goodScreen": false,
       "thumbColor": "#E3D5BE",
-      "needScores": [92, 55, 62, 90]
+      "needScores": [
+        92,
+        55,
+        62,
+        90
+      ]
     },
     {
       "id": 2,
@@ -30,7 +35,12 @@
       "stock": 5,
       "goodScreen": true,
       "thumbColor": "#CFE0D0",
-      "needScores": [85, 60, 66, 88]
+      "needScores": [
+        85,
+        60,
+        66,
+        88
+      ]
     },
     {
       "id": 3,
@@ -46,7 +56,12 @@
       "stock": 8,
       "goodScreen": false,
       "thumbColor": "#EBCFC3",
-      "needScores": [78, 35, 40, 82]
+      "needScores": [
+        78,
+        35,
+        40,
+        82
+      ]
     },
     {
       "id": 4,
@@ -62,7 +77,12 @@
       "stock": 4,
       "goodScreen": true,
       "thumbColor": "#F0E1B5",
-      "needScores": [88, 50, 60, 95]
+      "needScores": [
+        88,
+        50,
+        60,
+        95
+      ]
     },
     {
       "id": 5,
@@ -78,7 +98,12 @@
       "stock": 0,
       "goodScreen": true,
       "thumbColor": "#D9DCEB",
-      "needScores": [80, 85, 92, 78]
+      "needScores": [
+        80,
+        85,
+        92,
+        78
+      ]
     },
     {
       "id": 6,
@@ -94,7 +119,348 @@
       "stock": 2,
       "goodScreen": true,
       "thumbColor": "#E0CFCF",
-      "needScores": [60, 95, 85, 65]
+      "needScores": [
+        60,
+        95,
+        85,
+        65
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Cakra Ultra 14",
+      "processor": "Core i5",
+      "ramGb": 16,
+      "storageLabel": "SSD 512 GB",
+      "storageGb": 512,
+      "screenInch": 14,
+      "batteryHours": 9,
+      "weightKg": 1.25,
+      "price": 10499000,
+      "stock": 6,
+      "goodScreen": true,
+      "thumbColor": "#CFE0D0",
+      "needScores": [
+        90,
+        55,
+        75,
+        92
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Bima Ringan 13",
+      "processor": "Core i5",
+      "ramGb": 8,
+      "storageLabel": "SSD 256 GB",
+      "storageGb": 256,
+      "screenInch": 13.3,
+      "batteryHours": 11,
+      "weightKg": 1.1,
+      "price": 8299000,
+      "stock": 4,
+      "goodScreen": true,
+      "thumbColor": "#EBCFC3",
+      "needScores": [
+        91,
+        40,
+        55,
+        89
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Tunas Basic 14",
+      "processor": "Celeron",
+      "ramGb": 4,
+      "storageLabel": "SSD 128 GB",
+      "storageGb": 128,
+      "screenInch": 14,
+      "batteryHours": 7,
+      "weightKg": 1.4,
+      "price": 3699000,
+      "stock": 10,
+      "goodScreen": false,
+      "thumbColor": "#F0E1B5",
+      "needScores": [
+        70,
+        15,
+        20,
+        72
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Pelita Student 14",
+      "processor": "Core i3",
+      "ramGb": 8,
+      "storageLabel": "SSD 256 GB",
+      "storageGb": 256,
+      "screenInch": 14,
+      "batteryHours": 8,
+      "weightKg": 1.35,
+      "price": 5299000,
+      "stock": 7,
+      "goodScreen": false,
+      "thumbColor": "#D9DCEB",
+      "needScores": [
+        82,
+        30,
+        38,
+        80
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Samudra Work 15",
+      "processor": "Ryzen 5",
+      "ramGb": 16,
+      "storageLabel": "SSD 512 GB",
+      "storageGb": 512,
+      "screenInch": 15.6,
+      "batteryHours": 8,
+      "weightKg": 1.6,
+      "price": 8999000,
+      "stock": 5,
+      "goodScreen": true,
+      "thumbColor": "#E0CFCF",
+      "needScores": [
+        80,
+        62,
+        72,
+        90
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Elang Gaming 15",
+      "processor": "Ryzen 7",
+      "ramGb": 16,
+      "storageLabel": "SSD 512 GB",
+      "storageGb": 512,
+      "screenInch": 15.6,
+      "batteryHours": 5,
+      "weightKg": 2.2,
+      "price": 13999000,
+      "stock": 3,
+      "goodScreen": true,
+      "thumbColor": "#E3D5BE",
+      "needScores": [
+        58,
+        92,
+        82,
+        62
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Naga Pro 17",
+      "processor": "Core i9",
+      "ramGb": 32,
+      "storageLabel": "SSD 1 TB",
+      "storageGb": 1024,
+      "screenInch": 17,
+      "batteryHours": 4,
+      "weightKg": 2.6,
+      "price": 22999000,
+      "stock": 1,
+      "goodScreen": true,
+      "thumbColor": "#CFE0D0",
+      "needScores": [
+        50,
+        98,
+        93,
+        60
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Lukis Studio 16",
+      "processor": "Ryzen 9",
+      "ramGb": 32,
+      "storageLabel": "SSD 1 TB",
+      "storageGb": 1024,
+      "screenInch": 16,
+      "batteryHours": 7,
+      "weightKg": 1.95,
+      "price": 19499000,
+      "stock": 2,
+      "goodScreen": true,
+      "thumbColor": "#EBCFC3",
+      "needScores": [
+        75,
+        80,
+        97,
+        76
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Warna Creator 14",
+      "processor": "Core i7",
+      "ramGb": 16,
+      "storageLabel": "SSD 512 GB",
+      "storageGb": 512,
+      "screenInch": 14,
+      "batteryHours": 9,
+      "weightKg": 1.4,
+      "price": 12999000,
+      "stock": 3,
+      "goodScreen": true,
+      "thumbColor": "#F0E1B5",
+      "needScores": [
+        84,
+        55,
+        90,
+        82
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Kampus Hemat 15",
+      "processor": "Ryzen 3",
+      "ramGb": 8,
+      "storageLabel": "SSD 256 GB",
+      "storageGb": 256,
+      "screenInch": 15.6,
+      "batteryHours": 6,
+      "weightKg": 1.7,
+      "price": 4999000,
+      "stock": 9,
+      "goodScreen": false,
+      "thumbColor": "#D9DCEB",
+      "needScores": [
+        76,
+        28,
+        35,
+        78
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Niaga Slim 14",
+      "processor": "Core i5",
+      "ramGb": 8,
+      "storageLabel": "SSD 512 GB",
+      "storageGb": 512,
+      "screenInch": 14,
+      "batteryHours": 10,
+      "weightKg": 1.3,
+      "price": 7799000,
+      "stock": 6,
+      "goodScreen": false,
+      "thumbColor": "#E0CFCF",
+      "needScores": [
+        86,
+        45,
+        50,
+        91
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Mahasiswa Air 13",
+      "processor": "Ryzen 5",
+      "ramGb": 8,
+      "storageLabel": "SSD 512 GB",
+      "storageGb": 512,
+      "screenInch": 13.3,
+      "batteryHours": 12,
+      "weightKg": 1.15,
+      "price": 8499000,
+      "stock": 5,
+      "goodScreen": true,
+      "thumbColor": "#E3D5BE",
+      "needScores": [
+        93,
+        42,
+        58,
+        88
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Raya Office 15",
+      "processor": "Core i3",
+      "ramGb": 8,
+      "storageLabel": "SSD 512 GB",
+      "storageGb": 512,
+      "screenInch": 15.6,
+      "batteryHours": 7,
+      "weightKg": 1.7,
+      "price": 5799000,
+      "stock": 8,
+      "goodScreen": false,
+      "thumbColor": "#CFE0D0",
+      "needScores": [
+        74,
+        32,
+        40,
+        85
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Garuda Pro 16",
+      "processor": "Core i7",
+      "ramGb": 32,
+      "storageLabel": "SSD 1 TB",
+      "storageGb": 1024,
+      "screenInch": 16,
+      "batteryHours": 6,
+      "weightKg": 2.0,
+      "price": 17499000,
+      "stock": 2,
+      "goodScreen": true,
+      "thumbColor": "#EBCFC3",
+      "needScores": [
+        70,
+        86,
+        94,
+        74
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Pesona Touch 14",
+      "processor": "Core i5",
+      "ramGb": 16,
+      "storageLabel": "SSD 512 GB",
+      "storageGb": 512,
+      "screenInch": 14,
+      "batteryHours": 8,
+      "weightKg": 1.45,
+      "price": 11299000,
+      "stock": 0,
+      "goodScreen": true,
+      "thumbColor": "#F0E1B5",
+      "needScores": [
+        85,
+        50,
+        80,
+        86
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Kilat Gaming 17",
+      "processor": "Core i7",
+      "ramGb": 16,
+      "storageLabel": "SSD 1 TB",
+      "storageGb": 1024,
+      "screenInch": 17.3,
+      "batteryHours": 4,
+      "weightKg": 2.8,
+      "price": 16999000,
+      "stock": 3,
+      "goodScreen": true,
+      "thumbColor": "#D9DCEB",
+      "needScores": [
+        52,
+        94,
+        84,
+        58
+      ]
     }
   ]
 }
